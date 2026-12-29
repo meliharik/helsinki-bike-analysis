@@ -1,4 +1,4 @@
-import { $, h, s, load, whenNear, num, pct, signed, clock, lines, barRows, dotRows, explained, columns, week, calendar, pick, legend, tip, untip, stationMap, decode, place, trace, ticks, Exposure, chrome, settle, COLOR, INK, DAYS, MONTHS, esc } from './site.js';
+import { $, h, s, load, whenNear, num, pct, signed, clock, lines, barRows, dotRows, explained, columns, week, calendar, pick, legend, tip, untip, stationMap, decode, place, trace, ticks, Exposure, chrome, settle, COLOR, INK, DAYS, MONTHS, esc } from './site.js?v=b17831a1';
 
 const D = await load('page.json'), C = D.cities.helsinki, GOLD = COLOR.helsinki, SOFT = '#a6a6a3';
 chrome();
