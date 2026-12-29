@@ -9,5 +9,6 @@ python -m pip install -r requirements.txt
 python -m bikelab.sources helsinki data
 python -m bikelab.run helsinki --data data --context nordic-bikes/context --out results
 
-python nordic-bikes/report/findings.py helsinki --results results --out FINDINGS.md
+python nordic-bikes/site/make/city.py helsinki --data data --context nordic-bikes/context --results results
 (cd nordic-bikes/site && npm ci && node build.mjs helsinki ../../docs)
+python nordic-bikes/report/findings.py helsinki --results results --out FINDINGS.md
