@@ -96,7 +96,7 @@ On the eve of Juhannus Helsinki moves to the lake. 44% of the rides disappear, m
 
 Against a normal day of the same weekday, season and weather, 6 to 10 years each.
 
-* **3 April 2018** (−82%) The first day of the season, under nine centimetres of fresh snow. 612 people rode anyway.
+* **3 April 2018** (−82%) The first day of the season, under nine centimetres of fresh snow. There were 612 rides anyway.
 * **6 June 2019** (30,559 rides) The busiest day of all ten years, and the one at the top of this page. A clear Thursday at the start of the holidays, twenty degrees on average and little wind.
 * **29 March 2020** (+84%) First spring of the pandemic. For weeks every weekend beats the forecast by half or more. With everything closed, the bike was somewhere to go.
 * **26 May 2021** (−45%) 25 millimetres of rain and a hard wind all day.
@@ -187,7 +187,7 @@ September and October are moody months. The plain habit of a stand explains 38% 
 
 On top of that the graphs add next to nothing. Letting stands listen to the stands they trade bikes with moves the squared error by less than 0.2%, a second graph of the routes between them, with climbs, bike lanes and traffic, by less than 0.1%.
 
-The dashed line marks the ceiling. A stand in Helsinki sees 0.7 rides an hour, so most of the change from hour to hour is one person deciding to ride or not. No model can know that.
+The dashed line marks the ceiling. A stand in Helsinki sees 0.7 rides an hour, so 29% of the change is single people deciding to ride or not. No model can know that.
 
 What the two graphs are, how they learn, and what they say about bike lanes is on the [page about all five cities](https://meliharik.github.io/nordic-bikes/#graphs).
 
