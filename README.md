@@ -1,6 +1,6 @@
 # Helsinki by city bike
 
-[![A day of rides in Helsinki](docs/cover.jpg)](https://meliharik.github.io/helsinki-bike-analysis/)
+[![A yellow city bike in Helsinki](docs/cover.jpg)](https://meliharik.github.io/helsinki-bike-analysis/)
 
 23.9 million rides in Helsinki and Espoo since 2016: a city's diary kept by its bike stands, a morning that never came back, two days without a metro, and how much of tomorrow a model can see.
 
@@ -22,15 +22,15 @@ This project belongs to [Nordic bikes](https://github.com/meliharik/nordic-bikes
 
 1. April to July 2021 are published twice, 1.9 million rows in all.
 2. The files of 2017 lack the last day of every month.
-3. October 2021 has an empty duration column. The loader takes the duration from the two time stamps. For the numbers on the page it was estimated from the distance and the usual pace of the same pair of stands, because only distances were at hand. This touches 0.8 percent of the rides and no forecast.
+3. October 2021 has an empty duration column. The loader takes the duration from the two time stamps. For the published numbers it was estimated from the distance and the usual pace of the same pair of stands, because only distances were at hand. This touches 0.8 percent of the rides and no forecast.
 
 ## What is in here
 
 | Folder | Content |
 | --- | --- |
 | `docs/` | The page, served by GitHub Pages |
-| `results/` | Every number on the page as JSON, with Oslo, Bergen and Trondheim for comparison |
-| `FINDINGS.md` | The text of the page and the tables behind its charts |
+| `results/` | Every number of the study as JSON, with Oslo, Bergen and Trondheim for comparison |
+| `FINDINGS.md` | Everything that was found, in words, and the numbers behind it |
 | `run.sh` | From the published files to the page |
 
 The analysis itself is the Python package [`bikelab`](https://github.com/meliharik/nordic-bikes/tree/main/bikelab), which all projects share.
@@ -41,7 +41,7 @@ The analysis itself is the Python package [`bikelab`](https://github.com/melihar
 ./run.sh
 ```
 
-It downloads the rides (27 million rows), the weather and the street map, runs every analysis and builds the page. Plan for Python 3.11 or newer, 8 GB of memory and an evening. Everything except the forecast takes less than an hour.
+It downloads the rides (27 million rows), the weather and the street map, runs every analysis and builds the page. Plan for Python 3.11 and Node 22 or newer, 8 GB of memory and an evening. Everything except the forecast takes less than an hour.
 
 ## Data
 
@@ -53,4 +53,4 @@ It downloads the rides (27 million rows), the weather and the street map, runs e
 
 The data has no information about riders and no GPS. A path on the map is the route a careful cyclist would pick between two stands.
 
-The code is under the MIT licence.
+The code is under the MIT licence. It does not cover the photos on the page, [their authors and licences](https://github.com/meliharik/nordic-bikes/blob/main/site/photos/README.md) are listed one by one.

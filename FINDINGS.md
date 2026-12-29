@@ -1,12 +1,12 @@
 # Helsinki by city bike: all findings
 
-The text of [the page](https://meliharik.github.io/helsinki-bike-analysis/) and the numbers behind its charts. Written by `site/findings.py` in [nordic-bikes](https://github.com/meliharik/nordic-bikes) from the result files, so it always matches them.
+23.9 million rides in Helsinki and Espoo: a city's diary, the day the metro stopped, and how much of tomorrow a model can see.
+
+This is the long version of [the page](https://meliharik.github.io/helsinki-bike-analysis/). `report/findings.py` in [nordic-bikes](https://github.com/meliharik/nordic-bikes) writes it from the result files, so its numbers always match them.
 
 ## The bikes keep a diary
 
 I asked the data one question: when was a quiet stand suddenly full? Then I looked up what had happened there. The bikes had noticed a gold medal, an eclipse and a street party that moves every summer.
-
-*Chart: Rides per hour at a few stands, on six evenings and days the city remembers*
 
 > **How the days were found**
 >
@@ -20,8 +20,6 @@ Every August the Kallio Block Party takes over a different corner of the distric
 
 Arrivals on 1 May around Kaivopuisto and on the Flow Festival weekend, as a multiple of a normal day there. In 2018 it rained on the picnic, in 2020 and 2021 the pandemic called off both.
 
-*Chart: Where the Kallio Block Party was, according to the bikes*
-
 ## The morning never came back
 
 Helsinki rode most in 2019: 3.6 million rides from 349 stands. Then the offices went home. The city kept adding stands, 451 by now, and still the rides settled at 2.4 million a year, a third fewer.
@@ -32,19 +30,11 @@ What is missing is above all the morning. At stands open in both years, workday 
 >
 > Statistics Finland counts 16 percent of employees who mainly worked from home in 2023, four times as many as in 2018, and the travel survey of the Helsinki region names remote work as the reason why people make fewer trips. In Oslo the loss follows short evening hops instead, the kind that rental scooters took over. Both forces were at work in both cities. The hours show which one weighed more.
 
-*Chart: Rides on every day since the start*
-
-*Chart: Workday rides in 2023 compared with 2019, by hour*
-
 ## The day the metro stopped
 
 On 16 and 17 September 2021 the drivers of metro and trams were on strike, and the transport authority advised people to cycle or share a car. They cycled. Thursday saw 30% more rides than season, weekday and weather would give, Friday 38% more. On Wednesday and Saturday everything was normal.
 
 These were not the usual hops. Rides under a kilometre became fewer, rides of more than two kilometres grew by about half. For two days the bike did not feed the metro. It was the metro.
-
-*Chart: Rides per hour on the two strike days and on normal workdays that September*
-
-*Chart: Change by length of the ride*
 
 ## The last kilometre belongs to the bike
 
@@ -54,9 +44,7 @@ The day has a tide. At five in the morning 51% of the rides end at a station, at
 
 The ten busiest pairs of stands in the city have one thing in common: exactly one end is at a station.
 
-*Chart: Workday rides that start or end at a station*
-
-*Chart: The busiest pairs, April 2024 to October 2025*
+**The busiest pairs, April 2024 to October 2025**
 
 | At the station | At the other end | Kilometres | Rides |
 | --- | ---: | ---: | ---: |
@@ -74,21 +62,13 @@ Until 2023 a pass included half an hour per ride, and the data falls off a cliff
 
 Rides over half an hour went from 3.1% to 12.2% of the total. The typical ride barely changed, from 10.4 to 11.5 minutes, and the number of rides grew by 1%. The longer limit made people keep the bike longer. It did not bring more people to it.
 
-*Chart: How long rides last, minute by minute*
-
 ## An hour of rain takes almost half the riders
 
 Steady rain costs between 40% and 49% of the rides, whatever the time of the week. In Bergen, which has far more practice, the same rain takes only 27% from the morning commute.
 
-*Chart: Rides at each temperature, compared with 15 degrees*
-
 > **How this was measured**
 >
 > A Poisson model of daily rides with smooth curves for temperature, rain and wind, plus weekday, holidays, fresh snow, clouds and daylight. Every half month of every year gets its own level, so a warm day is only compared with colder days at most two weeks away. Bands are 95 percent intervals that allow for runs of similar days.
-
-*Chart: Rides lost in rain, by moment of the week*
-
-*Chart: How much of the change from day to day can be explained*
 
 ## Midsummer empties the city
 
@@ -97,7 +77,7 @@ On the eve of Juhannus Helsinki moves to the lake. 44% of the rides disappear, m
 Against a normal day of the same weekday, season and weather, 6 to 10 years each.
 
 * **3 April 2018** (−82%) The first day of the season, under nine centimetres of fresh snow. There were 612 rides anyway.
-* **6 June 2019** (30,559 rides) The busiest day of all ten years, and the one at the top of this page. A clear Thursday at the start of the holidays, twenty degrees on average and little wind.
+* **6 June 2019** (30,559 rides) The busiest day of all ten years. A clear Thursday at the start of the holidays, twenty degrees on average and little wind.
 * **29 March 2020** (+84%) First spring of the pandemic. For weeks every weekend beats the forecast by half or more. With everything closed, the bike was somewhere to go.
 * **26 May 2021** (−45%) 25 millimetres of rain and a hard wind all day.
 * **23 July 2022** (+61%) Probably not real. The weather grid has 14 millimetres of rain for that Saturday, and the riders behave as if they never saw it. A cloudburst can miss a city by a few kilometres.
@@ -107,13 +87,9 @@ Against a normal day of the same weekday, season and weather, 6 to 10 years each
 
 Nobody told the computer what is near a stand. It only saw when bikes leave and when they arrive, and sorted 453 stands into five groups. One of them is made of late nights: in Kallio and its neighbours 17% of the rides start between nine in the evening and five in the morning.
 
-Filled dots gain bikes in the morning, hollow dots lose them.
-
 > **How the groups were made**
 >
 > K means on the square root of each station's hourly shares: departures and arrivals on workdays, departures on weekends. Five groups were set by hand. The names are mine, given after looking at the map.
-
-*Chart: Workday rhythm of each group*
 
 ### Here the map explains the bikes
 
@@ -121,35 +97,27 @@ What lies within 300 metres of a stand, and how far it is from the centre, expla
 
 The network is the reason. It runs from the cathedral to the suburbs of Espoo, so there is a lot of difference to explain, and 454 stands to learn it from. All numbers come from predictions for stands the model had not seen.
 
-*Chart: What the busiest stations have around them*
-
 ## A good lane is worth a kilometre
 
 The pull of a destination peaks at one kilometre and has halved before two. What is on the way counts just as much: a route with cycling infrastructure from door to door draws 102% more rides than the same distance without any. Beyond the first kilometre and a half that is as good as bringing the destination 1.0 kilometres closer.
 
-Main roads seem to repel, but the data leaves room for doubt there. The thin line in the lower chart is the likely range.
+Main roads seem to repel, but the data leaves room for doubt there.
 
 > **What this model holds still**
 >
 > A gravity model with its own size for every origin and every destination, so busy stands cannot pose as good streets. Distance, climb, cycling infrastructure and main roads along the most likely route compete for the rest. Cities also build bike lanes where people already ride, so this is a link, not a promise that a new lane doubles the rides.
 
-*Chart: Pull of a destination by street distance*
-
-*Chart: What the way does to the number of rides*
-
 ## The fastest city is the one at five
 
 Helsinki's bikes count their own metres, so speed is measured here, not guessed. Early on workdays people push 13.4 km/h. On a weekend afternoon they roll at 11.1.
 
-The odometer is also a test for this page. 82% of the rides are at most 15 percent longer than the route I drew for them.
+The odometer is also a test for the routes in this project. 82% of the rides are at most 15 percent longer than the route I drew for them.
 
 Hills are small but not free. On slopes of three to four percent the way up takes 27% longer than the way down, and every ten metres of height cost a stand 2.1 points of its balance. Trucks carry between 2 and 7 bikes back for every hundred rides.
 
-*Chart: Median speed by hour, from the bike's own odometer*
-
 ## The interesting part
 
-So far this page looked back. From here on it looks ahead: how much of a city's cycling can a model know before it happens? Everything below was learned on older rides and scored on newer ones the models had never seen.
+So far this report looked back. From here on it looks ahead: how much of a city's cycling can a model know before it happens? Everything below was learned on older rides and scored on newer ones the models had never seen.
 
 ## Where is this bike going?
 
@@ -165,21 +133,15 @@ Most of what can be known about a rider sits in plain habit. The rest is in the 
 >
 > Every station gets a short list of numbers for how it behaves as a start and another for how it behaves as an end. The network combines them with time, weather and the way between, and starts from the nightly habit table instead of from zero. How much weight it gets against the table was chosen on weeks before the test.
 
-*Chart: The right station is among the first five guesses*
-
 ## How long will it take?
 
 If start and end are known, the ride time is almost settled. One speed for everybody misses the typical ride by 1.8 minutes, the usual time of the pair by 1.6. Trees that also see the hour, the slope and the temperature get it down to 1.4.
 
 What stays unpredictable is the wanderer. About 17% of the rides take twice as long as the way needs: a stop at the kiosk, a detour along the shore.
 
-*Chart: Rides whose time is guessed to within two minutes*
-
 ## How many bikes will leave this stand?
 
-This is the question an operator pays for, and the subject of my thesis. The forecast below was made one day ahead, hour by hour, for the last ten days of October 2025.
-
-*Chart: Rides per hour in the whole city, forecast and reality*
+This is the question an operator pays for, and the subject of my thesis. The forecasts are made 1, 3, 6 and 24 hours ahead, hour by hour, and scored on the last five weeks.
 
 ### Two graphs, hardly a difference
 
@@ -189,9 +151,7 @@ On top of that the graphs add next to nothing. Letting stands listen to the stan
 
 The dashed line marks the ceiling. A stand in Helsinki sees 0.7 rides an hour, so 29% of the change is single people deciding to ride or not. No model can know that.
 
-What the two graphs are, how they learn, and what they say about bike lanes is on the [page about all five cities](https://meliharik.github.io/nordic-bikes/#graphs).
-
-*Chart: Share of the change between hours and stands that each forecast explains*
+What the two graphs are, how they learn, and what they say about bike lanes is in the [findings about all five cities](https://github.com/meliharik/nordic-bikes/blob/main/FINDINGS.md#two-graphs-of-the-same-city).
 
 ## Where the lane shows its worth
 
@@ -199,17 +159,15 @@ A stand with a long history carries its streets inside its own numbers, and tell
 
 Bad weather asks how good the way really is.
 
-*Chart: What helps a stand to keep its riders in steady rain*
-
 ## How it was made
 
 The rides are open data of Helsinki Region Transport (HSL) and City Bike Finland: start, end, duration and distance of every trip, without any information about the rider. Weather is hourly from Open Meteo, streets and places are from OpenStreetMap, heights from open terrain tiles.
 
-There is no GPS in this data. Wherever this page shows a path, it is the route a careful cyclist would pick between the two stands.
+There is no GPS in this data. Wherever this project speaks of a path, it is the route a careful cyclist would pick between the two stands.
 
 Rides of less than a minute, and rides of less than three minutes back to the same stand, are false starts and were removed. So were rides over three hours and trips to workshop stands.
 
-*Chart: From the published files to the rides on this page*
+**From the published files to the rides in this report**
 
 |  |  |
 | --- | ---: |
@@ -228,7 +186,12 @@ Rides of less than a minute, and rides of less than three minutes back to the sa
 >
 > October 2021 has an empty duration column. Start, end and distance are there, so I estimated the duration of these 199,166 rides from the distance and the usual pace on the same pair of stands. The loader in the repository takes it from the two time stamps instead.
 
-## The numbers behind the charts
+## Sources
+
+* Rides: Helsinki Region Transport (HSL) and City Bike Finland, CC BY 4.0. Weather: Open Meteo, CC BY 4.0. Map data: OpenStreetMap contributors, ODbL.
+* For the reasons: [the night of the hockey gold](https://www.helsinkitimes.fi/finland/finland-news/domestic/16448-finland-complete-cinderella-story-at-2019-ice-hockey-world-championship.html), [times of the lunar eclipse in Helsinki](https://www.ursa.fi/blogi/zeniitti/2018/07/02/kuunpimennys-27-28-7-2018/), [Vappu in Kaivopuisto](https://www.myhelsinki.fi/en/see-and-do/events/vappu-may-day-celebration-2024), [Flow Festival 2019](https://www.flowfestival.com/en/2019/) and [its two cancelled years](https://www.flowfestival.com/current/uploads/2021/04/Flow-Festival-press-release-27.4.pdf), [Coldplay at the Olympic Stadium](https://news.pollstar.com/2024/08/01/coldplay-set-finnish-ticket-sales-record/), [outdoor parties in the summer of 2020](https://taju.uniarts.fi/bitstreams/eb9430ff-ce99-4365-ac98-8d5e21eabd10/download), the Kallio Block Party in [2019](https://www.hsl.fi/en/traffic-bulletins/2019/bus-routes-23-and-502-diverted-saturday-3-august-kallio-block-party-17814), [2023](https://hsl.fi/en/hsl/news/service-updates/2023/08/bus-and-tram-routes-running-via-hameentie-and-helsinginkatu-to-be-diverted-during-kallio-block-party-on-saturday-5-august) and [2025](https://www.hel.fi/en/news/kallio-block-party-to-affect-traffic-on-saturday-2-august), [the strike of September 2021](https://hel.fi/en/news/the-metro-and-trams-will-not-run-on-thursday-and-friday), [work from home in Finland](https://stat.fi/en/publication/clmysqwjvaohp0cutzds9c72e), [the travel survey of 2023](https://www.espoo.fi/en/news/2024/04/espoo-residents-walk-and-use-public-transport-more), [the longer ride time](https://hel.fi/en/news/the-city-bike-season-begins-on-1-april), [the snow of 23 April 2024](https://www.hsl.fi/en/hsl/news/service-updates/2024/04/major-disruptions-to-public-transport-due-to-weather-conditions).
+
+## All the numbers
 
 ### Helsinki by year
 
