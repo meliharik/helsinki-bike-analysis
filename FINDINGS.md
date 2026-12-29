@@ -30,6 +30,18 @@ What is missing is above all the morning. At stands open in both years, workday 
 >
 > Statistics Finland counts 16 percent of employees who mainly worked from home in 2023, four times as many as in 2018, and the travel survey of the Helsinki region names remote work as the reason why people make fewer trips. In Oslo the loss follows short evening hops instead, the kind that rental scooters took over. Both forces were at work in both cities. The hours show which one weighed more.
 
+### A cold summer, a hot one, and the rest
+
+I gave every year the weather that is usual for its weeks and counted again. The cold summer of 2017 cost 7% of the rides, the hot one of 2018 gave 5%, and the warm one of 2024 gave 5%. All other years move by less than one percent. The fall since 2019 stays as deep as it was: 33% as counted, 33% with the usual weather.
+
+The commute lost weight. In 2019 43% of the workday rides started in rush hour, in 2021 37%, and by 2025 it was 41% again.
+
+> **How this was measured**
+>
+> The model of daily rides behind the temperature curve gives every day an effect of its weather. Each day is moved to the average effect that the weather of the same weeks had in all years, and the days are added up again. The ranges come from drawing the model again and again.
+>
+> The model learns from single days. To see whether it holds for longer spells too, whole months were compared with the same months a year before and after. For every 10 rides that the model gives to the weather, the months show 9. Some people only wait for the next dry day. That makes the true effect on a whole year smaller, not larger.
+
 ## The day the metro stopped
 
 On 16 and 17 September 2021 the drivers of metro and trams were on strike, and the transport authority advised people to cycle or share a car. They cycled. Thursday saw 30% more rides than season, weekday and weather would give, Friday 38% more. On Wednesday and Saturday everything was normal.
@@ -43,6 +55,8 @@ Only 94 of 454 stands are within 250 metres of a metro or train station. More th
 The day has a tide. At five in the morning 51% of the rides end at a station, at eleven at night 23%. In the evening the bikes leave the stations and carry people home.
 
 The ten busiest pairs of stands in the city have one thing in common: exactly one end is at a station.
+
+On an average workday 833 bikes stand somewhere else at 13:00 than at five in the morning. They gather at the offices of Ruoholahti and Salmisaari and in the centre, and they leave the new homes at the western harbour and on Sompasaari.
 
 **The busiest pairs, April 2024 to October 2025**
 
@@ -60,7 +74,7 @@ The ten busiest pairs of stands in the city have one thing in common: exactly on
 
 Until 2023 a pass included half an hour per ride, and the data falls off a cliff at minute thirty. In 2024 the limit moved to sixty.
 
-Rides over half an hour went from 3.1% to 12.2% of the total. The typical ride barely changed, from 10.4 to 11.5 minutes, and the number of rides grew by 1%. The longer limit made people keep the bike longer. It did not bring more people to it.
+Rides over half an hour went from 3.1% to 12.2% of the total. The typical ride barely changed, from 10.4 to 11.5 minutes, and the number of rides grew by 1%. The longer limit made people keep the bike longer. It did not bring more people to it. With the usual weather in both years the rides would even have become fewer, by 3%.
 
 ## An hour of rain takes almost half the riders
 
@@ -145,7 +159,7 @@ This is the question an operator pays for, and the subject of my thesis. The for
 
 ### Two graphs, hardly a difference
 
-September and October are moody months. The plain habit of a stand explains 38% of the change, a model that also sees the weather and the last hours 63%.
+September and October are moody months. The plain habit of a stand explains 38% of the change, a model that also sees the weather and the last hours 63%. A simpler step takes most of that way: multiply the habit by how busy the last day was, and it explains 59%.
 
 On top of that the graphs add next to nothing. Letting stands listen to the stands they trade bikes with moves the squared error by less than 0.2%, a second graph of the routes between them, with climbs, bike lanes and traffic, by less than 0.1%.
 
@@ -195,18 +209,18 @@ Rides of less than a minute, and rides of less than three minutes back to the sa
 
 ### Helsinki by year
 
-| Year | Rides | Stands | Open days | Rides per open day | Median minutes | Rush hour share | Weekend day against workday | Round trips |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2016 | 367,275 | 46 | 183 | 2,007 | 9.3 | 43% | 66% | 3.2% |
-| 2017 | 1,508,638 | 145 | 177 | 8,523 | 10.6 | 43% | 81% | 2.2% |
-| 2018 | 2,964,886 | 257 | 212 | 13,985 | 10.1 | 43% | 80% | 2.0% |
-| 2019 | 3,611,363 | 349 | 214 | 16,876 | 9.6 | 43% | 76% | 1.9% |
-| 2020 | 2,958,178 | 352 | 223 | 13,265 | 11.2 | 38% | 89% | 2.3% |
-| 2021 | 2,734,224 | 453 | 214 | 12,777 | 10.9 | 37% | 88% | 2.2% |
-| 2022 | 2,380,137 | 454 | 214 | 11,122 | 10.4 | 40% | 81% | 2.0% |
-| 2023 | 2,452,365 | 453 | 214 | 11,460 | 10.3 | 40% | 78% | 2.0% |
-| 2024 | 2,479,515 | 452 | 214 | 11,586 | 11.3 | 41% | 78% | 3.1% |
-| 2025 | 2,418,355 | 451 | 214 | 11,301 | 11.5 | 41% | 81% | 3.2% |
+| Year | Rides | Stands | Open days | Rides per open day | Median minutes | Rush hour share | Weekend day against workday | Round trips | Rides with the usual weather | Effect of the weather |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 2016 | 367,275 | 46 | 183 | 2,007 | 9.3 | 43% | 66% | 3.2% | 363,000 | +1.2% |
+| 2017 | 1,508,638 | 145 | 177 | 8,523 | 10.6 | 43% | 81% | 2.2% | 1,628,000 | −7.3% |
+| 2018 | 2,964,886 | 257 | 212 | 13,985 | 10.1 | 43% | 80% | 2.0% | 2,811,000 | +5.5% |
+| 2019 | 3,611,363 | 349 | 214 | 16,876 | 9.6 | 43% | 76% | 1.9% | 3,622,000 | −0.3% |
+| 2020 | 2,958,178 | 352 | 223 | 13,265 | 11.2 | 38% | 89% | 2.3% | 2,968,000 | −0.3% |
+| 2021 | 2,734,224 | 453 | 214 | 12,777 | 10.9 | 37% | 88% | 2.2% | 2,714,000 | +0.7% |
+| 2022 | 2,380,137 | 454 | 214 | 11,122 | 10.4 | 40% | 81% | 2.0% | 2,395,000 | −0.6% |
+| 2023 | 2,452,365 | 453 | 214 | 11,460 | 10.3 | 40% | 78% | 2.0% | 2,436,000 | +0.7% |
+| 2024 | 2,479,515 | 452 | 214 | 11,586 | 11.3 | 41% | 78% | 3.1% | 2,361,000 | +5.0% |
+| 2025 | 2,418,355 | 451 | 214 | 11,301 | 11.5 | 41% | 81% | 3.2% | 2,429,000 | −0.4% |
 
 ### Rides at each temperature, compared with 15 °C
 
