@@ -104,6 +104,8 @@ Nobody told the computer what is near a stand. It only saw when bikes leave and 
 > **How the groups were made**
 >
 > K means on the square root of each station's hourly shares: departures and arrivals on workdays, departures on weekends. Five groups were set by hand. The names are mine, given after looking at the map.
+>
+> The page shows three kinds instead of five. Three is the largest number on which two halves of the weeks agree in all five cities, five shows more of the details.
 
 ### Here the map explains the bikes
 
@@ -354,15 +356,53 @@ Reduction of the squared error, with the 95 percent range from drawing whole tes
 | station and route graph, against boosted trees | +0.16% (−0.47% to +0.82%) |
 | boosted trees, against usual level | +39.63% (+32.10% to +47.03%) |
 
+### The same contest in early summer: explained change
+
+Five weeks until the middle of June, Helsinki until 2025-06-15.
+
+|  | Helsinki |
+| --- | ---: |
+| same hour last week | 38.1% |
+| usual level | 57.2% |
+| usual level, scaled by the last day | 60.6% |
+| boosted trees | 66.2% |
+| network, no graph | 66.3% |
+| station graph | 66.6% |
+| station and route graph | 66.6% |
+| two graphs, streets hidden | 66.6% |
+| ceiling | 80.2% |
+
+Reduction of the squared error in early summer, with the 95 percent range from drawing whole test days again:
+
+|  | Helsinki |
+| --- | ---: |
+| station graph, against network, no graph | +0.85% (−0.16% to +1.77%) |
+| station and route graph, against station graph | +0.03% (−0.24% to +0.29%) |
+| station and route graph, against network, no graph | +0.88% (+0.05% to +1.62%) |
+| station and route graph, against two graphs, streets hidden | −0.01% (−0.03% to 0.00%) |
+| station and route graph, against boosted trees | +1.14% (−1.29% to +2.96%) |
+| boosted trees, against usual level | +20.96% (+17.04% to +24.82%) |
+
+### What each piece of knowledge adds, one day ahead
+
+Points of explained change on top of the line before. In brackets the 95 percent range of the squared error that it removes.
+
+|  | Helsinki |
+| --- | ---: |
+| the habit alone explains | 38.2% |
+| the last hours and days | +21.3 (+28.6% to +39.6%) |
+| the calendar | +0.5 (+0.6% to +1.9%) |
+| the weather | +1.9 (+1.2% to +9.6%) |
+| what is around | 0.0 (−0.2% to +0.1%) |
+
 ### How well can a stand without a past be guessed?
 
 Explained difference between stands the model has never seen, as one kind of knowledge after another is added.
 
 |  | Helsinki |
 | --- | ---: |
-| place in the city | 61.4% |
-| what is around | 75.4% |
-| how busy the neighbours are | 75.2% |
-| the streets | 75.6% |
-| the streets, shuffled | 75.0% |
-| added by the streets, points | +0.3 (−0.1 to +0.8) |
+| place in the city | 61.5% |
+| what is around | 75.6% |
+| the streets | 76.2% |
+| the streets, shuffled | 75.4% |
+| added by the streets, points | +0.6 (0.0 to +1.1) |

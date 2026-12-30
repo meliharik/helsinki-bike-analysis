@@ -13,11 +13,12 @@ This project belongs to [Nordic bikes](https://github.com/meliharik/nordic-bikes
 * **The diary.** A search for stands that are suddenly full found the night of the hockey gold in 2019, the lunar eclipse of 2018, every Vappu picnic and four nights of Coldplay. It also finds the Kallio Block Party, which moves every year. In the three years I could check, the bikes had the right address.
 * **The morning.** At stands open in both years, workday rides between six and nine fell by 52 percent from 2019 to 2023, evening rides by 37. In Oslo it was the other way around.
 * **The strike.** When metro and trams stood still on 16 and 17 September 2021, the city made 30 and 38 percent more rides than season and weather would give. Hops under a kilometre became fewer, rides over two kilometres grew by about half.
+* **The clock tells what is around.** Sorted by their hours alone, the 453 stands fall into three kinds: offices and stations, homes, and free time with late nights. Around the first kind there are four times as many offices as around the others.
 * **The last kilometre.** One stand in five is at a metro or train station, and 54 percent of the rides touch one. All ten of the busiest pairs have a station at exactly one end.
 * **Thirty extra minutes.** Since 2024 a ride may take 60 minutes instead of 30. Rides over half an hour went from 3 to 12 percent of the total. The number of rides grew by 1 percent, and with the usual weather in both years it would have fallen by 3.
 * **Weather of a year.** The cold summer of 2017 cost 7 percent of the rides, the hot one of 2018 gave 5. The fall of a third since 2019 has nothing to do with it.
 * **Bike lanes.** At the same distance a route with cycling infrastructure all the way draws twice as many rides. In steady rain, stands with more of it around keep more of their riders.
-* **Forecast.** Hour by hour and up to a day ahead, a trained model explains 63 percent of the change at single stands. The plain habit of a stand explains 38, and 59 when it is multiplied by how busy the last day was. Chance alone sets a ceiling of 71. Two graphs of stands and routes change the error by less than 0.2 percent.
+* **Forecast.** Hour by hour and up to a day ahead, a trained model explains 63 percent of the change at single stands. The plain habit of a stand explains 38, and 59 when it is multiplied by how busy the last day was. Chance alone sets a ceiling of 71. Two graphs of stands and routes take off 0.1 percent of the error in autumn and 0.9 in early summer, the street details nothing in either. That question belongs to my master's thesis and has [its own page](https://meliharik.github.io/nordic-bikes/thesis/), in plain words and in technical ones.
 
 ## Three faults in the official files
 
